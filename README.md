@@ -4,7 +4,7 @@ I'm a Free Lancer with 25 years of professional experience, currently exploring 
 
 ## What I'm Building
 
-**[Saudizle](https://www.saudizle.com)** — a Saudi Arabia-focused resource platform designed to help expatriates navigate everyday life, services and opportunities in the Kingdom.
+**[Saudizle](https://www.saudizle.com)** - a Saudi Arabia-focused resource platform designed to help expatriates navigate everyday life, services and opportunities in the Kingdom.
 
 ## Current Project
 
